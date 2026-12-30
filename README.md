@@ -1,7 +1,7 @@
 # Command
 
-An isometric strategy game set on a contested winter coast.
+An isometric real-time strategy game about industry, reconnaissance, and deception in an alternate Cold War. Build a base, keep a column supplied, or bluff your opponent into defending the wrong valley.
 
-Preproduction. There is no playable build yet. [GameLobby](https://github.com/tumbletoad/gamelobby) will supply the party and match lifecycle. See the [design brief](docs/design.md) for the first playtest.
+Command is in preproduction. There's no playable build yet. [GameLobby](https://github.com/tumbletoad/gamelobby) will bring the party together and let it choose a battlefield and its rules.
 
-Read the [vision](VISION.md). Licensed under [MIT](LICENSE).
+Read the [vision](VISION.md) and [map concepts](docs/design.md). Licensed under [MIT](LICENSE).
