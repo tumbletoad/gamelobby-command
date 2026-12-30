@@ -10,7 +10,7 @@ Imagine a future drawn by an engineer with a slide rule. A delicate experimental
 
 That world should feel just as convincing in the wet heat of a river delta as on a snowbound coast. Carry the shapes, sounds, and habits of each faction with you. Change what the place asks you to do.
 
-On the salt plateau you have room to build a great industrial base. A ridge hides a second approach, and dust gives a moving army away. In a crowded river port, three friends might be trying to get a single damaged machine onto a barge. One controls the locks, one escorts the machine, and one keeps the enemy looking upstream. The barge can leave without anyone having to destroy a base.
+On the salt plateau you have room to build a great industrial base. A ridge hides a second approach, and dust gives a moving army away. In a crowded river port, three friends might be trying to get a single damaged machine onto a barge. One scouts the road, one escorts the machine, and one keeps the enemy looking upstream. The barge can leave without anyone having to destroy a base.
 
 ## Read the ground
 

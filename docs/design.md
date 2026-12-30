@@ -1,6 +1,6 @@
 # Battlefields to try
 
-The first playtest should establish whether scouting, supply, and orders are enjoyable with a friend. The other proposals explore different ways to win. Each map brings its own rules to the same party.
+The first playtest on The Strait should establish whether scouting, supply, and orders are enjoyable with a friend. The other proposals explore different ways to win. Each map brings its own rules to the same party.
 
 ## The Strait
 
