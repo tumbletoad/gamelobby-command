@@ -1,7 +1,7 @@
 # Command
 
-An isometric real-time strategy game about industry, reconnaissance, and deception in an alternate Cold War. Build a base, keep a column supplied, or bluff your opponent into defending the wrong valley.
+You can see where your friend's army is going. You know them well enough to wonder why they let you see it.
 
-Command is in preproduction. There's no playable build yet. The party will choose a battlefield in [GameLobby](https://github.com/tumbletoad/gamelobby). Each battlefield brings its own rules.
+Command is a real-time strategy game in early design for [GameLobby](https://github.com/tumbletoad/gamelobby). Each map can change the ground you fight on and what it takes to win. There's no playable build yet.
 
-Read the [vision](VISION.md) and [map concepts](docs/design.md). Licensed under [MIT](LICENSE).
+Explore [one possible direction](VISION.md) and [four battlefield sketches](docs/design.md). Licensed under [MIT](LICENSE).

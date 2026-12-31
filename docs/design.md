@@ -1,6 +1,6 @@
 # Battlefields to try
 
-The first playtest on The Strait should establish whether scouting, supply, and orders are enjoyable with a friend. The other proposals explore different ways to win. Each map brings its own rules to the same party.
+These four ideas explore how much a map can change what players do together. Each includes something to watch for in a playtest. We haven't chosen a first battlefield.
 
 ## The Strait
 
@@ -28,6 +28,6 @@ Check that each player can explain the other's last decision using only what app
 
 ## What stays with the party
 
-GameLobby owns the invitation, map choice, teams, and settings. The game core supplies selection, orders, production, and shared units. A battlefield supplies terrain, special machinery, events, and victory conditions.
+GameLobby owns the invitation, map choice, teams, and settings. For these sketches, the core could handle selection, orders, production, and shared units. Each battlefield could add terrain, machinery, events, and its own victory conditions.
 
 Record command counts and simulation checksums. Compare outcomes after delayed orders and a reconnect. Show the winner and relevant measures such as control time or convoy progress back in the same party.

@@ -1,5 +1,7 @@
 # Command vision
 
+*One possible direction is an isometric strategy game set in an imagined Cold War. The world, story and rules are still open.*
+
 A train disappears into the tunnel ten seconds early. The enemy has cut the power to the signal box, or your friend on the other side of the hills has just sent the empty train as a decoy. You can send your scout plane to find out. It has enough fuel for one pass.
 
 The pleasure of Command is seeing a plan work because you understood something about the ground, the machines, or the person across the table.
@@ -30,4 +32,4 @@ A rush across a frozen strait might take the first relay. Leave a path along the
 
 The best reason to play the same opponent twice is a route you both saw too late. The best reason to change maps is that the person who beat you at building tanks now needs your help stealing a train.
 
-See the [map concepts](docs/design.md) for the first experiments.
+The [map sketches](docs/design.md) explore how that balance could shift from one round to the next.
